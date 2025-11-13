@@ -21,3 +21,35 @@ To use this method, create a new compilation step *before* the CSG tool. An exam
 You may specify an extension such as `.jmf` or `.rmf` as well for the file argument (both of these will provide greater precision and therefore have better mesh fidelity than MAP format).
 
 If you're working with a MAP format, such as when using Trenchbroom, you may wish to copy the MAP file first, then process it with Map2Prop, then copy this version to where CSG and the rest of the compile tools will be called on it.
+
+---
+
+## Commandline arguments
+
+```txt
+Positional arguments:
+  input                 .map/.rmf/.jmf/.obj/.ol file to convert
+  -v | --version        print current version
+  -h | --help           show this help message and exit
+
+Options:
+  -c | --mapcompile     modify .map input to replace func_map2prop with model entities after compile
+  -a | --noautocompile  do not automatically compile the model after conversion
+  -o | --output         specify an output directory
+  -g | --gameconfig     game config to use from config.ini
+  -m | --studiomdl      path to SC studiomdl.exe
+  -w | --wadlist        path to text file listing .wad files
+  -n | --wadcache       max number of .wad files to keep in memory
+  -s | --smoothing      angle threshold for applying smoothing (use 0 to smooth all edges)
+  -t | --time           timeout for running studiomdl.exe (default 60.0 seconds)
+  --verbose             enable verbose logging
+  --renamechrome        rename chrome textures (disables chrome)
+  --eager               use eager triangulation algorithm (faster)
+
+QC options:
+  --outputname          filename for the finished model
+  --scale               scale the model by this amount (default 1.0)
+  --gamma               darken/brighten textures (default 1.8)
+  --offset x y z        X Y Z offset to apply to the model (default 0 0 0)
+  --rotate              rotate the model by this many degrees
+```
