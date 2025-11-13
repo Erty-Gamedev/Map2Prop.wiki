@@ -2,7 +2,7 @@ Before using Map2Prop you may want to open and edit config.ini next to the execu
 
 It lets you set various default values, such as the default edge smoothing threshold, as well as set up directories for where it will search for WAD files and place the converted models.
 
-### Sub-configurations
+## Sub-configurations
 
 A sub-configuration is declared by a line with title within square brackets (e.g. `[banana]`). Any following properties (up until the declaration of another sub-config) will override the default properties. A sub-config can be selected using the `--gameconfig <title>` argument, or by changing the *game config* property within the default block in config.ini.
 
