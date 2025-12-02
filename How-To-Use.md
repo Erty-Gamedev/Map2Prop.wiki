@@ -16,7 +16,7 @@ By using the `--mapcompile` argument on the executable it will export a MAP file
 
 To use this method, create a new compilation step *before* the CSG tool. An example setup is show below:
 
-<img width="625" height="394" alt="image" src="https://github.com/user-attachments/assets/b01a3434-f6cc-4e54-b2a5-1e458fbbc5d5" />
+<img width="625" height="394" alt="image" src="https://github.com/user-attachments/assets/c4164b5b-a7e2-4877-9abf-f80a354bcd3c" />
 
 You may specify an extension such as `.jmf` or `.rmf` as well for the file argument (both of these will provide greater precision and therefore have better mesh fidelity than MAP format).
 
