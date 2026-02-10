@@ -2,13 +2,13 @@ There's two ways to use Map2Prop: With out without *mapcompile*.
 
 With either method, the objects will be converted and exported as SMD files and a QC file will be generated as well. If the path to a *Sven Co-op studiomdl executable* has been set up, it will call it with the QC to compile the MDL model for you.
 
-## Without (drag-&-drop)
+# Without (drag-&-drop)
 
 This is the simplest and most basic way to use the application.
 
 Simply drag-&-drop a map file onto the executable (or call it on the commandline with the map file as the argument). The entire map will be merged into one model, with the exception of any *func_map2prop* entities with the *own_model* key set to `1` which will become their own models.
 
-## With *mapcompile*
+# With *mapcompile*
 
 This method allows seamless integration of Map2Prop into the compilation process.
 
@@ -24,7 +24,7 @@ If you're working with a MAP format, such as when using Trenchbroom, you may wis
 
 ---
 
-## Commandline arguments
+# Commandline arguments
 
 ```txt
 Positional arguments:
